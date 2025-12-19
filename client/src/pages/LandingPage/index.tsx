@@ -20,7 +20,6 @@ const Index = () => {
         <CtaSection />
         <Footer />
       </main>
-      <Footer />
     </div>
   )
 }

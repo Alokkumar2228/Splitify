@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Button } from "@/components/ui/button"
-import { ArrowRight, TrendingUp, DollarSign, PiggyBank } from 'lucide-react';
+import { TrendingUp, DollarSign, PiggyBank } from 'lucide-react';
 
 const HeroSection = () => {
   const [displayText, setDisplayText] = useState("Twigg ")
@@ -126,8 +126,7 @@ const HeroSection = () => {
                          
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="hero" size="xl" className="group">
-                Join the Waitlist
-                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+                Sign up
               </Button>
               <Button variant="subtle" size="xl">
                 Watch Demo

@@ -7,7 +7,7 @@ import { BalanceSummary } from '@/components/BalanceSummary';
 import { GroupsList } from '@/components/GroupsList';
 import { CreateGroupModal } from '@/components/CreateGroupModal';
 import { useExpenseStore } from '@/store/expenseStore';
-
+import NavBar from '@/pages/LandingPage/components/NavBar';
 const Index = () => {
   const [showCreateGroup, setShowCreateGroup] = useState(false);
   const { currentUser, groups } = useExpenseStore();
@@ -15,21 +15,7 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
-      <header className="sticky top-0 z-40 bg-background/80 backdrop-blur-md border-b border-border/50">
-        <div className="container py-4">
-          <div className="flex items-center justify-between">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl gradient-primary flex items-center justify-center shadow-glow">
-                <Wallet className="h-5 w-5 text-primary-foreground" />
-              </div>
-              <div>
-                <h1 className="text-xl font-bold text-foreground">SplitWise</h1>
-                <p className="text-sm text-muted-foreground">Hi, {currentUser.name}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </header>
+      <NavBar />  
 
       <main className="container py-6 space-y-8">
         {/* Balance Summary */}

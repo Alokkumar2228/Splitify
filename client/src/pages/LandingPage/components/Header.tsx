@@ -52,7 +52,7 @@ const Header = () => {
                 Sign In
               </Button>
               <Button variant="hero" size="lg">
-                Join Waitlist
+                Sign up 
               </Button>
             </div>
           </div>
