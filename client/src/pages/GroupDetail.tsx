@@ -20,6 +20,7 @@ import { useExpenseStore } from '@/store/expenseStore';
 import { SimplifiedDebt } from '@/types/expense';
 import { cn } from '@/lib/utils';
 import { toast } from 'sonner';
+import NavBar from './LandingPage/components/NavBar';
 
 export default function GroupDetail() {
   const { groupId } = useParams<{ groupId: string }>();
@@ -83,6 +84,7 @@ export default function GroupDetail() {
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
+        <NavBar />  
       <header className="sticky top-0 z-40 bg-background/80 backdrop-blur-md border-b border-border/50">
         <div className="container py-4">
           <div className="flex items-center gap-4">
@@ -90,7 +92,6 @@ export default function GroupDetail() {
               onClick={() => navigate('/')}
               className="p-2 rounded-lg hover:bg-muted transition-colors"
             >
-              <ArrowLeft className="h-5 w-5" />
             </button>
             
             <div className="flex items-center gap-3 flex-1">
