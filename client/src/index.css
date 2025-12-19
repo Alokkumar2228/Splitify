@@ -1,4 +1,11 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Twigg Design System - Gen Z Personal Finance Platform
+All colors MUST be HSL.
+*/
+
 @layer base {
   :root {
     /* Base Colors */
